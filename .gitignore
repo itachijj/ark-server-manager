@@ -1,0 +1,9 @@
+bin/
+obj/
+publicacion*/
+instalador/salida/
+*.user
+*.suo
+*.log
+appsettings.local.json
+server-profiles.json

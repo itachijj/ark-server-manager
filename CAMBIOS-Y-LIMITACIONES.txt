@@ -1,0 +1,24 @@
+ITA Dino Manager — actualización de RCON
+
+CORREGIDO EN EL CÓDIGO FUENTE
+- Las consultas ARK que acaban sin marcador final se aíslan por conexión TCP.
+- El siguiente comando autentica una sesión TCP nueva, sin reenviar el anterior.
+- Se conserva la comprobación estricta de ID y tipo; los errores cierran la conexión lógica.
+- Se conserva el diagnóstico de IDs/Tipos sin incluir datos privados.
+- Pruebas locales nuevas: 8 consultas consecutivas y respuesta tardía del socket anterior.
+- Simulador de UI compatible con conexiones aisladas.
+
+LIMITACIONES
+- No hay conexión real a tu servidor ASE/ASA en este entorno.
+- No se compiló Beta.exe aquí: falta el SDK de .NET y no hay acceso para descargarlo.
+- Una respuesta dividida con más de 500 ms entre paquetes aún podría quedar incompleta.
+- Una sesión lógica puede estar lista aunque el TCP se abra por cada consulta.
+- No modifica servidores ARK, perfiles guardados ni contraseñas.
+
+COMPILAR EN WINDOWS
+1. Instalar .NET SDK 10 desde https://dotnet.microsoft.com/download/dotnet/10.0
+2. Extraer TODO el ZIP.
+3. Doble clic en COMPILAR-EN-WINDOWS.cmd.
+4. Comprobar publicacion\Beta.exe. Guardar copia del Beta.exe previo.
+5. Probar primero solo la conexión y ListPlayers en ASE Genesis 2.
+6. Si vuelve a fallar, copiar la alerta completa (sin contraseñas).

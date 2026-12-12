@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Beta</AssemblyName>
+    <ApplicationIcon>Assets\ita-manager.ico</ApplicationIcon>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.23" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+    <PackageReference Include="SharpCompress" Version="0.50.8" />
+    <EmbeddedResource Include="catalog.json" LogicalName="ArkManager.catalog.json" />
+    <EmbeddedResource Include="creatures.json" LogicalName="ArkManager.creatures.json" />
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+</Project>
+

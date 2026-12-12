@@ -1,0 +1,7 @@
+Iconos ilustrativos de referencia para los 711 objetos del catálogo ITA Dino Manager.
+Proceden del archivo ITA_Dino_Manager_Iconos_711_Completo (1).zip proporcionado por el usuario.
+Son ilustraciones originales de referencia y no reproducciones exactas de los iconos oficiales de ARK.
+Los nombres de archivo coinciden con el campo Code del catálogo.
+
+Los identificadores técnicos del catálogo se atribuyen a ARK Official Community Wiki (ark.wiki.gg),
+recuperados el 2026-11-11. Consulta CATALOG.md para la atribución y licencia del catálogo.

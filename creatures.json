@@ -1,0 +1,3807 @@
+{
+  "Source": "ARK Official Community Wiki: Creature IDs, retrieved 2026-11-15",
+  "SourceUrl": "https://ark.wiki.gg/wiki/Creature_IDs",
+  "Items": [
+    {
+      "Name": "Aberrant Achatina",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Achatina_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP_Aberrant.Achatina_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Anglerfish",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Angler_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Anglerfish/Angler_Character_BP_Aberrant.Angler_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Ankylosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Ankylo_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ankylo/Ankylo_Character_BP_Aberrant.Ankylo_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Araneo",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "SpiderS_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Small/SpiderS_Character_BP_Aberrant.SpiderS_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Arthropluera",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Arthro_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Arthropluera/Arthro_Character_BP_Aberrant.Arthro_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Baryonyx",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Baryonyx_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Baryonyx/Baryonyx_Character_BP_Aberrant.Baryonyx_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Beelzebufo",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "Toad_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Toad/Toad_Character_BP_Aberrant.Toad_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Carbonemys",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "Turtle_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Turtle/Turtle_Character_BP_Aberrant.Turtle_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Carnotaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Carno_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Carno/Carno_Character_BP_Aberrant.Carno_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Cnidaria",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Cnidaria_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Cnidaria/Cnidaria_Character_BP_Aberrant.Cnidaria_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Coelacanth",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Coel_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP_Aberrant.Coel_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Concavenator",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Concavenator_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Concavenator/Concavenator_Character_BP_Aberrant.Concavenator_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Dimetrodon",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Dimetro_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dimetrodon/Dimetro_Character_BP_Aberrant.Dimetro_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Dimorphodon",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Dimorph_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dimorphodon/Dimorph_Character_BP_Aberrant.Dimorph_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Diplocaulus",
+      "Category": "Amphibians",
+      "Map": "Aberration",
+      "EntityId": "Diplocaulus_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP_Aberrant.Diplocaulus_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Diplodocus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Diplodocus_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Diplodocus/Diplodocus_Character_BP_Aberrant.Diplodocus_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Dire Bear",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Direbear_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP_Aberrant.Direbear_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Dodo",
+      "Category": "Birds",
+      "Map": "Aberration",
+      "EntityId": "Dodo_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP_Aberrant.Dodo_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Doedicurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Doed_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Doedicurus/Doed_Character_BP_Aberrant.Doed_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Dung Beetle",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "DungBeetle_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/DungBeetle/DungBeetle_Character_BP_Aberrant.DungBeetle_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Electrophorus",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Eel_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Eel/Eel_Character_BP_Aberrant.Eel_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Equus",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Equus_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Aberrant.Equus_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Fasolasuchus",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "Fasola_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Fasolasuchus/Fasola_Character_BP_Aberrant.Fasola_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Gigantopithecus",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Bigfoot_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Bigfoot/Bigfoot_Character_BP_Aberrant.Bigfoot_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Gigantoraptor",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Gigantoraptor_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Gigantoraptor/Gigantoraptor_Character_BP_Aberrant.Gigantoraptor_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Iguanodon",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Iguanodon_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Iguanodon/Iguanodon_Character_BP_Aberrant.Iguanodon_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Lystrosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Lystro_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Lystrosaurus/Lystro_Character_BP_Aberrant.Lystro_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Manta",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Manta_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Manta/Manta_Character_BP_Aberrant.Manta_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Megalania",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "Megalania_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalania/Megalania_Character_BP_Aberrant.Megalania_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Megalosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Megalosaurus_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalosaurus/Megalosaurus_Character_BP_Aberrant.Megalosaurus_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Meganeura",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Dragonfly_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dragonfly/Dragonfly_Character_BP_Aberrant.Dragonfly_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Moschops",
+      "Category": "Synapsids",
+      "Map": "Aberration",
+      "EntityId": "Moschops_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Moschops/Moschops_Character_BP_Aberrant.Moschops_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Otter",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Otter_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Oviraptor",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Oviraptor_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Oviraptor/Oviraptor_Character_BP_Aberrant.Oviraptor_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Ovis",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Sheep_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sheep/Sheep_Character_BP_Aberrant.Sheep_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Paraceratherium",
+      "Category": "Mammals",
+      "Map": "Aberration",
+      "EntityId": "Paracer_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Paraceratherium/Paracer_Character_BP_Aberrant.Paracer_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Parasaur",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Para_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Para/Para_Character_BP_Aberrant.Para_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Piranha",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Piranha_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP_Aberrant.Piranha_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Pulmonoscorpius",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Scorpion_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Scorpion/Scorpion_Character_BP_Aberrant.Scorpion_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Purlovia",
+      "Category": "Synapsids",
+      "Map": "Aberration",
+      "EntityId": "Purlovia_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Purlovia/Purlovia_Character_BP_Aberrant.Purlovia_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Raptor",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Raptor_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/Raptor_Character_BP_Aberrant.Raptor_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Sabertooth Salmon",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Salmon_Character_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_Aberrant.Salmon_Character_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Sarco",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "Sarco_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sarco/Sarco_Character_BP_Aberrant.Sarco_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Spino",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Spino_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spino/Spino_Character_BP_Aberrant.Spino_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Stegosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Stego_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stego/Stego_Character_BP_Aberrant.Stego_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Titanoboa",
+      "Category": "Reptiles",
+      "Map": "Aberration",
+      "EntityId": "BoaFrill_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/BoaFrill/BoaFrill_Character_BP_Aberrant.BoaFrill_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Triceratops",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "Trike_Character_BP_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trike/Trike_Character_BP_Aberrant.Trike_Character_BP_Aberrant'"
+    },
+    {
+      "Name": "Aberrant Trilobite",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "Trilobite_Character_Aberrant_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trilobite/Trilobite_Character_Aberrant.Trilobite_Character_Aberrant'"
+    },
+    {
+      "Name": "Abyssal Alpha T-Rex",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "MegaRex_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Rex/Alpha/MegaRex_Character_BP_Abyssal.MegaRex_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Ankylosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aquatica",
+      "EntityId": "Ankylo_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Ankylosaurus/Ankylo_Character_BP_Abyssal.Ankylo_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Moschops",
+      "Category": "Synapsids",
+      "Map": "Aquatica",
+      "EntityId": "Moschops_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Moschops/Moschops_Character_BP_Abyssal.Moschops_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Procoptodon",
+      "Category": "Mammals",
+      "Map": "Aquatica",
+      "EntityId": "Procoptodon_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Procoptodon/Procoptodon_Character_BP_Abyssal.Procoptodon_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Reaper King",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Reaper_Character_BP_Male_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Reaper/Reaper_Character_BP_Male_Abyssal.Reaper_Character_BP_Male_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Reaper Offspring",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Reaper_Character_BP_Offspring_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Reaper/Reaper_Character_BP_Offspring_Abyssal.Reaper_Character_BP_Offspring_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Reaper Queen",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Reaper_Character_BP_Female_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Reaper/Reaper_Character_BP_Female_Abyssal.Reaper_Character_BP_Female_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Rex",
+      "Category": "Dinosaurs",
+      "Map": "Aquatica",
+      "EntityId": "Rex_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Rex/Rex_Character_BP_Abyssal.Rex_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Stegosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Aquatica",
+      "EntityId": "Stego_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Stego/Stego_Character_BP_Abyssal.Stego_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Therizinosaur",
+      "Category": "Dinosaurs",
+      "Map": "Aquatica",
+      "EntityId": "Therizino_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Therizinosaurus/Therizino_Character_BP_Abyssal.Therizino_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Thylacoleo",
+      "Category": "Mammals",
+      "Map": "Aquatica",
+      "EntityId": "Thylacoleo_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Thylacoleo/Thylacoleo_Character_BP_Abyssal.Thylacoleo_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Abyssal Yutyrannus",
+      "Category": "Dinosaurs",
+      "Map": "Aquatica",
+      "EntityId": "Yutyrannus_Character_BP_Abyssal_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Abyssal/Yutyrannus/Yutyrannus_Character_BP_Abyssal.Yutyrannus_Character_BP_Abyssal'"
+    },
+    {
+      "Name": "Achatina",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Achatina_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP.Achatina_Character_BP'"
+    },
+    {
+      "Name": "Acrocanthosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Acrocanthosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Acrocanthosaurus/Acrocanthosaurus_Character_BP.Acrocanthosaurus_Character_BP'"
+    },
+    {
+      "Name": "Allosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Allo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Allosaurus/Allo_Character_BP.Allo_Character_BP'"
+    },
+    {
+      "Name": "Alpha Basilisk",
+      "Category": "Alpha Creatures",
+      "Map": "Aberration",
+      "EntityId": "MegaBasilisk_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Basilisk/MegaBasilisk_Character_BP.MegaBasilisk_Character_BP'"
+    },
+    {
+      "Name": "Alpha Blood Crystal Wyvern",
+      "Category": "Alpha Creatures",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Mega_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/CrystalWyvern/CrystalWyvern_Character_BP_Mega.CrystalWyvern_Character_BP_Mega'"
+    },
+    {
+      "Name": "Alpha Carno",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "MegaCarno_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Carno/MegaCarno_Character_BP.MegaCarno_Character_BP'"
+    },
+    {
+      "Name": "Alpha Chrysaora",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "MegaChrysaora_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Chrysaora/Alpha/MegaChrysaora_Character_BP.MegaChrysaora_Character_BP'"
+    },
+    {
+      "Name": "Alpha Corrupted Master Controller",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "VRMainBoss_Character_Hard_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/VRMainBoss/VRMainBoss_Character_Hard.VRMainBoss_Character_Hard'"
+    },
+    {
+      "Name": "Alpha Dakosaurus",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Dakosaurus_Character_BP_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Dakosaurus/Alpha/Dakosaurus_Character_BP_Alpha.Dakosaurus_Character_BP_Alpha'"
+    },
+    {
+      "Name": "Alpha Deathworm",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "MegaDeathworm_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Deathworm/MegaDeathworm_Character_BP.MegaDeathworm_Character_BP'"
+    },
+    {
+      "Name": "Alpha Fire Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "MegaWyvern_Character_BP_Fire_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/MegaWyvern_Character_BP_Fire.MegaWyvern_Character_BP_Fire'"
+    },
+    {
+      "Name": "Alpha Karkinos",
+      "Category": "Alpha Creatures",
+      "Map": "Aberration",
+      "EntityId": "MegaCrab_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Crab/MegaCrab_Character_BP.MegaCrab_Character_BP'"
+    },
+    {
+      "Name": "Alpha King Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "KingKaiju_Character_BP_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/KingKaiju/KingKaiju_Character_BP_Alpha.KingKaiju_Character_BP_Alpha'"
+    },
+    {
+      "Name": "Alpha Leedsichthys",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "Alpha_Leedsichthys_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Leedsichthys/Alpha_Leedsichthys_Character_BP.Alpha_Leedsichthys_Character_BP'"
+    },
+    {
+      "Name": "Alpha Malleocephalus",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "MegaMalleocephalus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Malleocephalus/Alpha/MegaMalleocephalus_Character_BP.MegaMalleocephalus_Character_BP'"
+    },
+    {
+      "Name": "Alpha Megalodon",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "MegaMegalodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalodon/MEgaMegalodon_Character_BP.MegaMegalodon_Character_BP'"
+    },
+    {
+      "Name": "Alpha Moeder, Master of the Ocean",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "EelBoss_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/EelBoss/EelBoss_Character_BP_Hard.EelBoss_Character_BP_Hard'"
+    },
+    {
+      "Name": "Alpha Mosasaur",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "Mosa_Character_BP_Mega_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Mosasaurus/Mosa_Character_BP_Mega.Mosa_Character_BP_Mega'"
+    },
+    {
+      "Name": "Alpha Raptor",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "MegaRaptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/MegaRaptor_Character_BP.MegaRaptor_Character_BP'"
+    },
+    {
+      "Name": "Alpha Surface Reaper King",
+      "Category": "Alpha Creatures",
+      "Map": "Aberration",
+      "EntityId": "MegaXenomorph_Character_BP_Male_Surface_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/MegaXenomorph_Character_BP_Male_Surface.MegaXenomorph_Character_BP_Male_Surface'"
+    },
+    {
+      "Name": "Alpha T-Rex",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "MegaRex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/MegaRex_Character_BP.MegaRex_Character_BP'"
+    },
+    {
+      "Name": "Alpha Tridacna",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "AlphaCorruptTridacna_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/AlphaCorruptTridacna/AlphaCorruptTridacna_Character_BP.AlphaCorruptTridacna_Character_BP'"
+    },
+    {
+      "Name": "Alpha Tusoteuthis",
+      "Category": "Alpha Creatures",
+      "Map": "General",
+      "EntityId": "Mega_Tusoteuthis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Tusoteuthis/Mega_Tusoteuthis_Character_BP.Mega_Tusoteuthis_Character_BP'"
+    },
+    {
+      "Name": "Alpha Water Wyvern",
+      "Category": "Alpha Creatures",
+      "Map": "Aquatica",
+      "EntityId": "MegaWyvern_Character_BP_Water_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/WaterWyvern/Alpha/MegaWyvern_Character_BP_Water.MegaWyvern_Character_BP_Water'"
+    },
+    {
+      "Name": "Alpha X-Triceratops",
+      "Category": "Alpha Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Trike_Character_BP_Retrieve_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Retrieve/Volcanic/Volcano_Trike_Character_BP_Retrieve_Alpha.Volcano_Trike_Character_BP_Retrieve_Alpha'"
+    },
+    {
+      "Name": "Amargasaurus",
+      "Category": "Dinosaurs",
+      "Map": "Lost Island",
+      "EntityId": "Amargasaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Dinos/Amargasaurus/Amargasaurus_Character_BP.Amargasaurus_Character_BP'"
+    },
+    {
+      "Name": "Ammonite",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Ammonite_Character_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ammonite/Ammonite_Character.Ammonite_Character'"
+    },
+    {
+      "Name": "Andrewsarchus",
+      "Category": "Mammals",
+      "Map": "Fjordur",
+      "EntityId": "Andrewsarchus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Fjordur/Dinos/Andrewsarchus/Andrewsarchus_Character_BP.Andrewsarchus_Character_BP'"
+    },
+    {
+      "Name": "Anglerfish",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Angler_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Anglerfish/Angler_Character_BP.Angler_Character_BP'"
+    },
+    {
+      "Name": "Ankylosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Ankylo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ankylo/Ankylo_Character_BP.Ankylo_Character_BP'"
+    },
+    {
+      "Name": "Araneo",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "SpiderS_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Small/SpiderS_Character_BP.SpiderS_Character_BP'"
+    },
+    {
+      "Name": "Archaeopteryx",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Archa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Archaeopteryx/Archa_Character_BP.Archa_Character_BP'"
+    },
+    {
+      "Name": "Archelon",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Archelon_Character_BP_ASA_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Archelon/Dinos/Archelon_Character_BP_ASA.Archelon_Character_BP_ASA'"
+    },
+    {
+      "Name": "Argentavis",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Argent_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Argentavis/Argent_Character_BP.Argent_Character_BP'"
+    },
+    {
+      "Name": "Armadoggo",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Doggo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/Wasteland/Dinos/Doggo/Doggo_Character_BP.Doggo_Character_BP'"
+    },
+    {
+      "Name": "Arthropluera",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Arthro_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Arthropluera/Arthro_Character_BP.Arthro_Character_BP'"
+    },
+    {
+      "Name": "Astrocetus",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "SpaceWhale_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/SpaceWhale/SpaceWhale_Character_BP.SpaceWhale_Character_BP'"
+    },
+    {
+      "Name": "Astrodelphis",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "SpaceDolphin_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/SpaceDolphin/SpaceDolphin_Character_BP.SpaceDolphin_Character_BP'"
+    },
+    {
+      "Name": "Aureliax",
+      "Category": "Reptiles",
+      "Map": "Lost Colony",
+      "EntityId": "SnowDragon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/SnowDragon/SnowDragon_Character_BP.SnowDragon_Character_BP'"
+    },
+    {
+      "Name": "Autumn Drakeling",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "ShoulderDragon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Autumn.ShoulderDragon_Character_BP_Autumn'"
+    },
+    {
+      "Name": "Baryonyx",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Baryonyx_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Baryonyx/Baryonyx_Character_BP.Baryonyx_Character_BP'"
+    },
+    {
+      "Name": "Basilisk",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Basilisk_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP'"
+    },
+    {
+      "Name": "Basilisk Ghost",
+      "Category": "Event Creatures",
+      "Map": "Aberration",
+      "EntityId": "Ghost_Basilisk_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Basilisk/Ghost_Basilisk_Character_BP.Ghost_Basilisk_Character_BP'"
+    },
+    {
+      "Name": "Basilosaurus",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Basilosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Basilosaurus/Basilosaurus_Character_BP.Basilosaurus_Character_BP'"
+    },
+    {
+      "Name": "Beelzebufo",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Toad_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Toad/Toad_Character_BP.Toad_Character_BP'"
+    },
+    {
+      "Name": "Beta Corrupted Master Controller",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "VRMainBoss_Character_Medium_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/VRMainBoss/VRMainBoss_Character_Medium.VRMainBoss_Character_Medium'"
+    },
+    {
+      "Name": "Beta King Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "KingKaiju_Character_BP_Beta_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/KingKaiju/KingKaiju_Character_BP_Beta.KingKaiju_Character_BP_Beta'"
+    },
+    {
+      "Name": "Beta Moeder, Master of the Ocean",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "EelBoss_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/EelBoss/EelBoss_Character_BP_Medium.EelBoss_Character_BP_Medium'"
+    },
+    {
+      "Name": "Bison",
+      "Category": "Mammals",
+      "Map": "Ragnarok",
+      "EntityId": "Bison_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Bison/Bison_Character_BP.Bison_Character_BP'"
+    },
+    {
+      "Name": "Blood Crystal Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Blood_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/CrystalWyvern/CrystalWyvern_Character_BP_Blood.CrystalWyvern_Character_BP_Blood'"
+    },
+    {
+      "Name": "Bloodstalker",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BogSpider_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BogSpider/BogSpider_Character_BP.BogSpider_Character_BP'"
+    },
+    {
+      "Name": "Boaratos",
+      "Category": "Mammals",
+      "Map": "Astraeos",
+      "EntityId": "Boaratos_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Boaratos/Boaratos_Character_BP.Boaratos_Character_BP'"
+    },
+    {
+      "Name": "Bone Fire Wyvern",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Bone_MegaWyvern_Character_BP_Fire_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Bone_MegaWyvern_Character_BP_Fire.Bone_MegaWyvern_Character_BP_Fire'"
+    },
+    {
+      "Name": "Brontosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Sauropod_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sauropod/Sauropod_Character_BP.Sauropod_Character_BP'"
+    },
+    {
+      "Name": "Broodmother Lysrix",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "SpiderL_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Large/SpiderL_Character_BP.SpiderL_Character_BP'"
+    },
+    {
+      "Name": "Broodmother Lysrix (Alpha)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "SpiderL_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Large/SpiderL_Character_BP_Hard.SpiderL_Character_BP_Hard'"
+    },
+    {
+      "Name": "Broodmother Lysrix (Beta)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "SpiderL_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Large/SpiderL_Character_BP_Medium.SpiderL_Character_BP_Medium'"
+    },
+    {
+      "Name": "Broodmother Lysrix (Gamma)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "SpiderL_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spider-Large/SpiderL_Character_BP_Easy.SpiderL_Character_BP_Easy'"
+    },
+    {
+      "Name": "Brute Araneo",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "SpiderS_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Bog/SpiderS_Character_BP_Hunt.SpiderS_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Astrocetus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "SpaceWhale_Character_BP_Brute_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Lunar/SpaceWhale_Character_BP_Brute.SpaceWhale_Character_BP_Brute'"
+    },
+    {
+      "Name": "Brute Basilosaurus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Basilosaurus_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Basilosaurus_Character_BP_Hunt.Basilosaurus_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Bloodstalker",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BogSpider_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Bog/BogSpider_Character_BP_Hunt.BogSpider_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Ferox",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Shapeshifter_Large_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Arctic/Shapeshifter_Large_Character_BP_Hunt.Shapeshifter_Large_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Fire Wyvern",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Wyvern_Character_BP_Fire_GauntletBoss_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Gauntlet/Volcanic/Wyvern_Character_BP_Fire_GauntletBoss.Wyvern_Character_BP_Fire_GauntletBoss'"
+    },
+    {
+      "Name": "Brute Leedsichthys",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Leedsichthys_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Leedsichthys_Character_BP_Hunt.Leedsichthys_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Magmasaur",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Cherufe_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Volcanic/Cherufe_Character_BP_Hunt.Cherufe_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Malfunctioned Tek Giganotosaurus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicGigant_Character_BP_Malfunctioned_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Lunar/BionicGigant_Character_BP_Malfunctioned_Hunt.BionicGigant_Character_BP_Malfunctioned_Hunt'"
+    },
+    {
+      "Name": "Brute Malfunctioned Tek Rex",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicRex_Character_BP_Malfunctioned_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Lunar/BionicRex_Character_BP_Malfunctioned_Hunt.BionicRex_Character_BP_Malfunctioned_Hunt'"
+    },
+    {
+      "Name": "Brute Mammoth",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Mammoth_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Arctic/Mammoth_Character_BP_Hunt.Mammoth_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Megaloceros",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Stag_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Arctic/Stag_Character_BP_Hunt.Stag_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Plesiosaur",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Plesiosaur_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Plesiosaur_Character_BP_Hunt.Plesiosaur_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Reaper King",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Xenomorph_Character_BP_Male_InitialBuryOnly_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Lunar/Xenomorph_Character_BP_Male_InitialBuryOnly_Hunt.Xenomorph_Character_BP_Male_InitialBuryOnly_Hunt'"
+    },
+    {
+      "Name": "Brute Sarco",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Sarco_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Bog/Sarco_Character_BP_Hunt.Sarco_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute Seeker",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Pteroteuthis_Char_BP_HuntFollower_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Lunar/Pteroteuthis_Char_BP_HuntFollower.Pteroteuthis_Char_BP_HuntFollower'"
+    },
+    {
+      "Name": "Brute Tusoteuthis",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Tusoteuthis_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Tusoteuthis_Character_BP_Hunt.Tusoteuthis_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Allosaurus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Allo_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Volcanic/Volcano_Allo_Character_BP_Hunt.Volcano_Allo_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Megalodon",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Megalodon_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Ocean_Megalodon_Character_BP_Hunt.Ocean_Megalodon_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Mosasaurus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Mosa_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Ocean/Ocean_Mosa_Character_BP_Hunt.Ocean_Mosa_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Raptor",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Raptor_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Bog/Bog_Raptor_Character_BP_Hunt.Bog_Raptor_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Rex",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Rex_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Volcanic/Volcano_Rex_Character_BP_Hunt.Volcano_Rex_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Rock Elemental",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Golem_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Volcanic/Volcano_Golem_Character_BP_Hunt.Volcano_Golem_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Spino",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Spino_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Bog/Bog_Spino_Character_BP_Hunt.Bog_Spino_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Brute X-Yutyrannus",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Yutyrannus_Character_BP_Hunt_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Hunt/Arctic/Snow_Yutyrannus_Character_BP_Hunt.Snow_Yutyrannus_Character_BP_Hunt'"
+    },
+    {
+      "Name": "Bulbdog",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "LanternPug_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/LanternPug/LanternPug_Character_BP.LanternPug_Character_BP'"
+    },
+    {
+      "Name": "Bulbdog Ghost",
+      "Category": "Event Creatures",
+      "Map": "Aberration",
+      "EntityId": "Ghost_LanternPug_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/LanternPug/Ghost_LanternPug_Character_BP.Ghost_LanternPug_Character_BP'"
+    },
+    {
+      "Name": "Burrowbuck",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "Jackalope_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Jackalope/Jackalope_Character_BP.Jackalope_Character_BP'"
+    },
+    {
+      "Name": "Carbonemys",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Turtle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Turtle/Turtle_Character_BP.Turtle_Character_BP'"
+    },
+    {
+      "Name": "Carcharodontosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Carcha_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Carcharodontosaurus/Carcha_Character_BP.Carcha_Character_BP'"
+    },
+    {
+      "Name": "Carnotaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Carno_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Carno/Carno_Character_BP.Carno_Character_BP'"
+    },
+    {
+      "Name": "Castoroides",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Beaver_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Beaver/Beaver_Character_BP.Beaver_Character_BP'"
+    },
+    {
+      "Name": "Cat",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Cat_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Cat/Cat_Character_BP.Cat_Character_BP'"
+    },
+    {
+      "Name": "Ceratosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Ceratosaurus_Character_BP_ASA_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Ceratosaurus/Dinos/Ceratosaurus_Character_BP_ASA.Ceratosaurus_Character_BP_ASA'"
+    },
+    {
+      "Name": "Cerberax",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "Cerberus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Cerberus/Cerberus_Character_BP.Cerberus_Character_BP'"
+    },
+    {
+      "Name": "Chalicotherium",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Chalico_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Chalicotherium/Chalico_Character_BP.Chalico_Character_BP'"
+    },
+    {
+      "Name": "Chalk Golem",
+      "Category": "Fantasy Creatures",
+      "Map": "Valguero",
+      "EntityId": "ChalkGolem_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Mods/Valguero/Assets/Dinos/RockGolem/ChalkGolem/ChalkGolem_Character_BP.ChalkGolem_Character_BP'"
+    },
+    {
+      "Name": "Chrysaora",
+      "Category": "Invertebrates",
+      "Map": "Aquatica",
+      "EntityId": "Chrysaora_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Chrysaora/Chrysaora_Character_BP.Chrysaora_Character_BP'"
+    },
+    {
+      "Name": "Cnidaria",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Cnidaria_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Cnidaria/Cnidaria_Character_BP.Cnidaria_Character_BP'"
+    },
+    {
+      "Name": "Coelacanth",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Coel_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Coelacanth/Coel_Character_BP.Coel_Character_BP'"
+    },
+    {
+      "Name": "Compy",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Compy_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Compy/Compy_Character_BP.Compy_Character_BP'"
+    },
+    {
+      "Name": "Concavenator",
+      "Category": "Dinosaurs",
+      "Map": "Scorched Earth",
+      "EntityId": "Concavenator_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Concavenator/Concavenator_Character_BP.Concavenator_Character_BP'"
+    },
+    {
+      "Name": "Corrupted Arthropluera",
+      "Category": "Invertebrates",
+      "Map": "Extinction",
+      "EntityId": "Arthro_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Arthropluera/Arthro_Character_BP_Corrupt.Arthro_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Avatar",
+      "Category": "Mammals",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bot_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Bots/Bot_Character_BP.Bot_Character_BP'"
+    },
+    {
+      "Name": "Corrupted Carnotaurus",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Carno_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Carno/Carno_Character_BP_Corrupt.Carno_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Chalicotherium",
+      "Category": "Mammals",
+      "Map": "Extinction",
+      "EntityId": "Chalico_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Chalicotherium/Chalico_Character_BP_Corrupt.Chalico_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Dilophosaur",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Dilo_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dilo/Dilo_Character_BP_Corrupt.Dilo_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Dimorphodon",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Dimorph_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Dimorphodon/Dimorph_Character_BP_Corrupt.Dimorph_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Giganotosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Gigant_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Giganotosaurus/Gigant_Character_BP_Corrupt.Gigant_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Paraceratherium",
+      "Category": "Mammals",
+      "Map": "Extinction",
+      "EntityId": "Paracer_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Paraceratherium/Paracer_Character_BP_Corrupt.Paracer_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Pteranodon",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Ptero_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Ptero/Ptero_Character_BP_Corrupt.Ptero_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Raptor",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Raptor_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Raptor/Raptor_Character_BP_Corrupt.Raptor_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Reaper King",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Xenomorph_Character_BP_Male_Tamed_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Nameless/Xenomorph_Character_BP_Male_Tamed_Corrupt.Xenomorph_Character_BP_Male_Tamed_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Rex",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Rex_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Rex/Rex_Character_BP_Corrupt.Rex_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Rock Drake",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "RockDrake_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/RockDrake/RockDrake_Character_BP_Corrupt.RockDrake_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Spino",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Spino_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Spino/Spino_Character_BP_Corrupt.Spino_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Stegosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Stego_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Stego/Stego_Character_BP_Corrupt.Stego_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Triceratops",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Trike_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/Trike_Character_BP_Corrupt.Trike_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Corrupted Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Wyvern_Character_BP_Fire_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Wyvern/Wyvern_Character_BP_Fire_Corrupt.Wyvern_Character_BP_Fire_Corrupt'"
+    },
+    {
+      "Name": "Cosmo",
+      "Category": "Invertebrates",
+      "Map": "Aberration",
+      "EntityId": "JumpingSpider_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/Steampunk/Dinos/JumpingSpider/JumpingSpider_Character_BP.JumpingSpider_Character_BP'"
+    },
+    {
+      "Name": "Cryolophosaurus",
+      "Category": "Dinosaurs",
+      "Map": "Lost Colony",
+      "EntityId": "Cryolophosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Cryolophosaurus/Cryolophosaurus_Character_BP.Cryolophosaurus_Character_BP'"
+    },
+    {
+      "Name": "Crystal Wyvern Queen (Alpha)",
+      "Category": "Bosses",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Boss_Hard_C",
+      "Blueprint": "Blueprint'/Game/Mods/CrystalIsles/Assets/Dinos/CIBoss/CrystalWyvern_Character_BP_Boss_Hard.CrystalWyvern_Character_BP_Boss_Hard'"
+    },
+    {
+      "Name": "Crystal Wyvern Queen (Beta)",
+      "Category": "Bosses",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Boss_Medium_C",
+      "Blueprint": "Blueprint'/Game/Mods/CrystalIsles/Assets/Dinos/CIBoss/CrystalWyvern_Character_BP_Boss_Medium.CrystalWyvern_Character_BP_Boss_Medium'"
+    },
+    {
+      "Name": "Crystal Wyvern Queen (Gamma)",
+      "Category": "Bosses",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Boss_Easy_C",
+      "Blueprint": "Blueprint'/Game/Mods/CrystalIsles/Assets/Dinos/CIBoss/CrystalWyvern_Character_BP_Boss_Easy.CrystalWyvern_Character_BP_Boss_Easy'"
+    },
+    {
+      "Name": "Cymathoa",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Cymathoa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Cymathoa/Cymathoa_Character_BP.Cymathoa_Character_BP'"
+    },
+    {
+      "Name": "Cymathoa (Alpha)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Cymathoa_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Cymathoa/Cymathoa_Character_BP_Hard.Cymathoa_Character_BP_Hard'"
+    },
+    {
+      "Name": "Cymathoa (Beta)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Cymathoa_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Cymathoa/Cymathoa_Character_BP_Medium.Cymathoa_Character_BP_Medium'"
+    },
+    {
+      "Name": "Cymathoa (Gamma)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Cymathoa_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Cymathoa/Cymathoa_Character_BP_Easy.Cymathoa_Character_BP_Easy'"
+    },
+    {
+      "Name": "Daeodon",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Daeodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Daeodon/Daeodon_Character_BP.Daeodon_Character_BP'"
+    },
+    {
+      "Name": "Dakosaurus",
+      "Category": "Reptiles",
+      "Map": "Aquatica",
+      "EntityId": "Dakosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Dakosaurus/Dakosaurus_Character_BP.Dakosaurus_Character_BP'"
+    },
+    {
+      "Name": "Deathworm",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Deathworm_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/DeathWorm/DeathWorm_Character_BP.DeathWorm_Character_BP'"
+    },
+    {
+      "Name": "Defense Unit",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Defender_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Tank/Defender_Character_BP.Defender_Character_BP'"
+    },
+    {
+      "Name": "Deinonychus",
+      "Category": "Dinosaurs",
+      "Map": "Valguero",
+      "EntityId": "Deinonychus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/Uberraptor/Deinonychus_Character_BP.Deinonychus_Character_BP'"
+    },
+    {
+      "Name": "Deinosuchus",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Deinosuchusasa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Deinosuchus/Deinosuchusasa_Character_BP.Deinosuchusasa_Character_BP'"
+    },
+    {
+      "Name": "Deinotherium",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "DeinotheriumASA_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Deinotherium/Dinos/DeinotheriumASA_Character_BP.DeinotheriumASA_Character_BP'"
+    },
+    {
+      "Name": "Desert Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "DesertKaiju_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/DesertKaiju/DesertKaiju_Character_BP.DesertKaiju_Character_BP'"
+    },
+    {
+      "Name": "Desert Titan Flock",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "DesertKaiju_FirstFlockChar_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/DesertKaiju/DesertKaiju_FirstFlockChar_BP.DesertKaiju_FirstFlockChar_BP'"
+    },
+    {
+      "Name": "Desmodus",
+      "Category": "Mammals",
+      "Map": "Fjordur",
+      "EntityId": "Desmodus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Fjordur/Dinos/Desmodus/Desmodus_Character_BP.Desmodus_Character_BP'"
+    },
+    {
+      "Name": "Dilophosaur",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Dilo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dilo/Dilo_Character_BP.Dilo_Character_BP'"
+    },
+    {
+      "Name": "Dimetrodon",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Dimetro_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dimetrodon/Dimetro_Character_BP.Dimetro_Character_BP'"
+    },
+    {
+      "Name": "Dimorphodon",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Dimorph_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dimorphodon/Dimorph_Character_BP.Dimorph_Character_BP'"
+    },
+    {
+      "Name": "Dinopithecus",
+      "Category": "Mammals",
+      "Map": "Lost Island",
+      "EntityId": "Dinopithecus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Dinos/Dinopithecus/Dinopithecus_Character_BP.Dinopithecus_Character_BP'"
+    },
+    {
+      "Name": "Dinopithecus King (Alpha)",
+      "Category": "Bosses",
+      "Map": "Lost Island",
+      "EntityId": "BossDinopithecus_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Boss/BossDinopithecus_Character_BP_Hard.BossDinopithecus_Character_BP_Hard'"
+    },
+    {
+      "Name": "Dinopithecus King (Beta)",
+      "Category": "Bosses",
+      "Map": "Lost Island",
+      "EntityId": "BossDinopithecus_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Boss/BossDinopithecus_Character_BP_Medium.BossDinopithecus_Character_BP_Medium'"
+    },
+    {
+      "Name": "Dinopithecus King (Gamma)",
+      "Category": "Bosses",
+      "Map": "Lost Island",
+      "EntityId": "BossDinopithecus_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Boss/BossDinopithecus_Character_BP_Easy.BossDinopithecus_Character_BP_Easy'"
+    },
+    {
+      "Name": "Diplocaulus",
+      "Category": "Amphibians",
+      "Map": "General",
+      "EntityId": "Diplocaulus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP.Diplocaulus_Character_BP'"
+    },
+    {
+      "Name": "Diplodocus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Diplodocus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Diplodocus/Diplodocus_Character_BP.Diplodocus_Character_BP'"
+    },
+    {
+      "Name": "Dire Bear",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Direbear_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP.Direbear_Character_BP'"
+    },
+    {
+      "Name": "Direwolf",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Direwolf_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Direwolf/Direwolf_Character_BP.Direwolf_Character_BP'"
+    },
+    {
+      "Name": "Direwolf Ghost",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Ghost_Direwolf_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Direwolf/Ghost_Direwolf_Character_BP.Ghost_Direwolf_Character_BP'"
+    },
+    {
+      "Name": "Diseased Leech",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Leech_Character_Diseased_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Leech/Leech_Character_Diseased.Leech_Character_Diseased'"
+    },
+    {
+      "Name": "Dodo",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Dodo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP'"
+    },
+    {
+      "Name": "Dodo Wyvern",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "DodoWyvern_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/DodoWyvern/DodoWyvern_Character_BP.DodoWyvern_Character_BP'"
+    },
+    {
+      "Name": "DodoRex",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "DodoRex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/DodoRex/DodoRex_Character_BP.DodoRex_Character_BP'"
+    },
+    {
+      "Name": "Doedicurus",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Doed_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Doedicurus/Doed_Character_BP.Doed_Character_BP'"
+    },
+    {
+      "Name": "Dragon (Alpha)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Dragon_Character_BP_Boss_Hard_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dragon/Dragon_Character_BP_Boss_Hard.Dragon_Character_BP_Boss_Hard'"
+    },
+    {
+      "Name": "Dragon (Beta)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Dragon_Character_BP_Boss_Medium_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dragon/Dragon_Character_BP_Boss_Medium.Dragon_Character_BP_Boss_Medium'"
+    },
+    {
+      "Name": "Dragon (Gamma)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Dragon_Character_BP_Boss_Easy_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dragon/Dragon_Character_BP_Boss_Easy.Dragon_Character_BP_Boss_Easy'"
+    },
+    {
+      "Name": "Dreadmare",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "DarkPegasus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/DarkPegasus/DarkPegasus_Character_BP.DarkPegasus_Character_BP'"
+    },
+    {
+      "Name": "Dreadnoughtus",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "Dreadnoughtus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Dreadnoughtus/Dreadnoughtus_Character_BP.Dreadnoughtus_Character_BP'"
+    },
+    {
+      "Name": "Dung Beetle",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "DungBeetle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/DungBeetle/DungBeetle_Character_BP.DungBeetle_Character_BP'"
+    },
+    {
+      "Name": "Dunkleosteus",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Dunkle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dunkleosteus/Dunkle_Character_BP.Dunkle_Character_BP'"
+    },
+    {
+      "Name": "Eel Minion",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "EelMinion_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/EelBoss/EelMinion_Character_BP_Easy.EelMinion_Character_BP_Easy'"
+    },
+    {
+      "Name": "Elderclaw",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "SpiritBear_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/SpiritBear/SpiritBear_Character_BP.SpiritBear_Character_BP'"
+    },
+    {
+      "Name": "Electrophorus",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Eel_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Eel/Eel_Character_BP.Eel_Character_BP'"
+    },
+    {
+      "Name": "Ember Crystal Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_Ember_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/CrystalWyvern/CrystalWyvern_Character_BP_Ember.CrystalWyvern_Character_BP_Ember'"
+    },
+    {
+      "Name": "Enforcer",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Enforcer_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Enforcer/Enforcer_Character_BP.Enforcer_Character_BP'"
+    },
+    {
+      "Name": "Enigmasaur",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "Chameleon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Chameleon/Chameleon_Character_BP.Chameleon_Character_BP'"
+    },
+    {
+      "Name": "Enraged Corrupted Rex",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "MegaRex_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Rex/MegaRex_Character_BP_Corrupt.MegaRex_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Enraged Triceratops",
+      "Category": "Dinosaurs",
+      "Map": "Extinction",
+      "EntityId": "MegaTrike_Character_BP_Corrupt_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Corrupt/Trike/MegaTrike_Character_BP_Corrupt.MegaTrike_Character_BP_Corrupt'"
+    },
+    {
+      "Name": "Equus",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Equus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP'"
+    },
+    {
+      "Name": "Eurypterid",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Euryp_Character_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Eurypterid/Euryp_Character.Euryp_Character'"
+    },
+    {
+      "Name": "Exo-Mek",
+      "Category": "Vehicles",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Exosuit_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/Exosuit/Exosuit_Character_BP.Exosuit_Character_BP'"
+    },
+    {
+      "Name": "Fasolasuchus",
+      "Category": "Reptiles",
+      "Map": "Scorched Earth",
+      "EntityId": "Fasola_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Fasolasuchus/Fasola_Character_BP.Fasola_Character_BP'"
+    },
+    {
+      "Name": "Featherlight",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "LanternBird_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/LanternBird/LanternBird_Character_BP.LanternBird_Character_BP'"
+    },
+    {
+      "Name": "Fenrir",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "Fenrir_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Fjordur/Dinos/Fenrir/Fenrir_Character_BP.Fenrir_Character_BP'"
+    },
+    {
+      "Name": "Ferox",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Shapeshifter_Small_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Shapeshifter/Shapeshifter_Small/Shapeshifter_Small_Character_BP.Shapeshifter_Small_Character_BP'"
+    },
+    {
+      "Name": "Ferox (Large)",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Shapeshifter_Large_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Shapeshifter/Shapeshifter_Large/Shapeshifter_Large_Character_BP.Shapeshifter_Large_Character_BP'"
+    },
+    {
+      "Name": "Fire Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_Fire_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Fire.Wyvern_Character_BP_Fire'"
+    },
+    {
+      "Name": "Fjordhawk",
+      "Category": "Birds",
+      "Map": "Fjordur",
+      "EntityId": "Fjordhawk_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Fjordur/Dinos/Fjordhawk/Fjordhawk_Character_BP.Fjordhawk_Character_BP'"
+    },
+    {
+      "Name": "Forest Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "ForestKaiju_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/ForestKaiju/ForestKaiju_Character_BP.ForestKaiju_Character_BP'"
+    },
+    {
+      "Name": "Forest Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Wyvern_Character_BP_Fire_Minion_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/ForestKaiju/Minion/Wyvern_Character_BP_Fire_Minion.Wyvern_Character_BP_Fire_Minion'"
+    },
+    {
+      "Name": "Fractalis",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Fractalis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Fractalis/Fractalis_Character_BP.Fractalis_Character_BP'"
+    },
+    {
+      "Name": "Fractalis (Alpha)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Fractalis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Fractalis/Fractalis_Character_BP_Hard.Fractalis_Character_BP_Hard'"
+    },
+    {
+      "Name": "Fractalis (Beta)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Fractalis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Fractalis/Fractalis_Character_BP_Medium.Fractalis_Character_BP_Medium'"
+    },
+    {
+      "Name": "Fractalis (Gamma)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Fractalis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Fractalis/Fractalis_Character_BP_Easy.Fractalis_Character_BP_Easy'"
+    },
+    {
+      "Name": "Gacha",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Gacha_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Gacha/Gacha_Character_BP.Gacha_Character_BP'"
+    },
+    {
+      "Name": "GachaClaus",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Gacha_Claus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Gacha/Gacha_Claus_Character_BP.Gacha_Claus_Character_BP'"
+    },
+    {
+      "Name": "Gallimimus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Galli_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Gallimimus/Galli_Character_BP.Galli_Character_BP'"
+    },
+    {
+      "Name": "Gamma Corrupted Master Controller",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "VRMainBoss_Character_Easy_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/VRMainBoss/VRMainBoss_Character_Easy.VRMainBoss_Character_Easy'"
+    },
+    {
+      "Name": "Gamma King Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "KingKaiju_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/KingKaiju/KingKaiju_Character_BP.KingKaiju_Character_BP'"
+    },
+    {
+      "Name": "Gamma Moeder, Master of the Ocean",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 1",
+      "EntityId": "EelBoss_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/EelBoss/EelBoss_Character_BP_Easy.EelBoss_Character_BP_Easy'"
+    },
+    {
+      "Name": "Gargantar",
+      "Category": "Reptiles",
+      "Map": "Dragontopia",
+      "EntityId": "Gargantar_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Dragontopia/Dragons/GasBagRhino/Gargantar_Character_BP.Gargantar_Character_BP'"
+    },
+    {
+      "Name": "Gasbags",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "GasBags_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/GasBag/GasBags_Character_BP.GasBags_Character_BP'"
+    },
+    {
+      "Name": "Giant Bee",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Bee_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Bee/Bee_Character_BP.Bee_Character_BP'"
+    },
+    {
+      "Name": "Giant Worker Bee",
+      "Category": "Invertebrates",
+      "Map": "Crystal Isles",
+      "EntityId": "HoneyBee_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Mods/CrystalIsles/Assets/Dinos/HoneyBee/HoneyBee_Character_BP.HoneyBee_Character_BP'"
+    },
+    {
+      "Name": "Gigadesmodus",
+      "Category": "Mammals",
+      "Map": "Lost Colony",
+      "EntityId": "BossBat_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/BossBat/BossBat_Character_BP.BossBat_Character_BP'"
+    },
+    {
+      "Name": "Giganotosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Gigant_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Giganotosaurus/Gigant_Character_BP.Gigant_Character_BP'"
+    },
+    {
+      "Name": "Gigantopithecus",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Bigfoot_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Bigfoot/Bigfoot_Character_BP.Bigfoot_Character_BP'"
+    },
+    {
+      "Name": "Gigantoraptor",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Gigantoraptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Gigantoraptor/Gigantoraptor_Character_BP.Gigantoraptor_Character_BP'"
+    },
+    {
+      "Name": "Gloon",
+      "Category": "Amphibians",
+      "Map": "Lost Colony",
+      "EntityId": "LostCharge_LanternPet_Char_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/LostChargePet/LostCharge_LanternPet_Char_BP.LostCharge_LanternPet_Char_BP'"
+    },
+    {
+      "Name": "Glowbug",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Lightbug_Character_BaseBP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Lightbug/Lightbug_Character_BaseBP.Lightbug_Character_BaseBP'"
+    },
+    {
+      "Name": "Glowtail",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "LanternLizard_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/LanternLizard/LanternLizard_Character_BP.LanternLizard_Character_BP'"
+    },
+    {
+      "Name": "Golden Striped Brute Megalodon",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Megalodon_Character_BP_Retrieve_Brute_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Retrieve/Ocean/Ocean_Megalodon_Character_BP_Retrieve_Brute.Ocean_Megalodon_Character_BP_Retrieve_Brute'"
+    },
+    {
+      "Name": "Golden Striped Megalodon",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Megalodon_Character_BP_Retrieve_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Retrieve/Ocean/Ocean_Megalodon_Character_BP_Retrieve.Ocean_Megalodon_Character_BP_Retrieve'"
+    },
+    {
+      "Name": "Grand Tortugar",
+      "Category": "Reptiles",
+      "Map": "Astraeos",
+      "EntityId": "GrandTortugar_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/GrandTortugar/GrandTortugar_Character_BP.GrandTortugar_Character_BP'"
+    },
+    {
+      "Name": "Griffin",
+      "Category": "Fantasy Creatures",
+      "Map": "Ragnarok",
+      "EntityId": "Griffin_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP'"
+    },
+    {
+      "Name": "Helicoprion",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Helicoprion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Helicoprion/Helicoprion_Character_BP.Helicoprion_Character_BP'"
+    },
+    {
+      "Name": "Hesperornis",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Hesperornis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Hesperornis/Hesperornis_Character_BP.Hesperornis_Character_BP'"
+    },
+    {
+      "Name": "Homarus",
+      "Category": "Invertebrates",
+      "Map": "Aquatica",
+      "EntityId": "Homarus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Homarus/Homarus_Character_BP.Homarus_Character_BP'"
+    },
+    {
+      "Name": "Hover Skiff",
+      "Category": "Vehicles",
+      "Map": "Genesis: Part 1",
+      "EntityId": "TekHoverSkiff_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/TekHoverSkiff/TekHoverSkiff_Character_BP.TekHoverSkiff_Character_BP'"
+    },
+    {
+      "Name": "Hyaenodon",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Hyaenodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Hyaenodon/Hyaenodon_Character_BP.Hyaenodon_Character_BP'"
+    },
+    {
+      "Name": "Ice Golem",
+      "Category": "Fantasy Creatures",
+      "Map": "Valguero",
+      "EntityId": "IceGolem_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/IceGolem/IceGolem_Character_BP.IceGolem_Character_BP'"
+    },
+    {
+      "Name": "Ice Titan",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "IceKaiju_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/IceKaiju/IceKaiju_Character_BP.IceKaiju_Character_BP'"
+    },
+    {
+      "Name": "Ice Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Ragnarok",
+      "EntityId": "Ragnarok_Wyvern_Override_Ice_C",
+      "Blueprint": "Blueprint'/Game/Mods/Ragnarok/Custom_Assets/Dinos/Wyvern/Ice_Wyvern/Ragnarok_Wyvern_Override_Ice.Ragnarok_Wyvern_Override_Ice'"
+    },
+    {
+      "Name": "Ice Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Ragnarok",
+      "EntityId": "Wyvern_Character_BP_Ice_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/IceWyvern/Wyvern_Character_BP_Ice.Wyvern_Character_BP_Ice'"
+    },
+    {
+      "Name": "Ichthyornis",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Ichthyornis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ichthyornis/Ichthyornis_Character_BP.Ichthyornis_Character_BP'"
+    },
+    {
+      "Name": "Ichthyosaurus",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Dolphin_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dolphin/Dolphin_Character_BP.Dolphin_Character_BP'"
+    },
+    {
+      "Name": "Iguanodon",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Iguanodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Iguanodon/Iguanodon_Character_BP.Iguanodon_Character_BP'"
+    },
+    {
+      "Name": "Injured Brute Reaper King",
+      "Category": "Brute Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Xenomorph_Character_BP_Male_InitialBuryOnly_Brute_Retrieve_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Retrieve/Lunar/Xenomorph_Character_BP_Male_InitialBuryOnly_Brute_Retrieve.Xenomorph_Character_BP_Male_InitialBuryOnly_Brute_Retrieve'"
+    },
+    {
+      "Name": "Insect Swarm",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "InsectSwarmChar_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Swarms/InsectSwarmChar_BP.InsectSwarmChar_BP'"
+    },
+    {
+      "Name": "Istiophorus",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Istiophorus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Istiophorus/Istiophorus_Character_BP.Istiophorus_Character_BP'"
+    },
+    {
+      "Name": "Jerboa",
+      "Category": "Mammals",
+      "Map": "Scorched Earth",
+      "EntityId": "Jerboa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Jerboa/Jerboa_Character_BP.Jerboa_Character_BP'"
+    },
+    {
+      "Name": "Jug Bug",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Jugbug_Character_BaseBP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Jugbug/JugBug_Character_BaseBP.JugBug_Character_BaseBP'"
+    },
+    {
+      "Name": "Kairuku",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Kairuku_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Kairuku/Kairuku_Character_BP.Kairuku_Character_BP'"
+    },
+    {
+      "Name": "Kaprosuchus",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Kaprosuchus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Kaprosuchus/Kaprosuchus_Character_BP.Kaprosuchus_Character_BP'"
+    },
+    {
+      "Name": "Karkinos",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Crab_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Crab/Crab_Character_BP.Crab_Character_BP'"
+    },
+    {
+      "Name": "Kathreptis",
+      "Category": "Invertebrates",
+      "Map": "Aquatica",
+      "EntityId": "Kathreptis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Kathreptis/Kathreptis_Character_BP.Kathreptis_Character_BP'"
+    },
+    {
+      "Name": "Kentrosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Kentro_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Kentrosaurus/Kentro_Character_BP.Kentro_Character_BP'"
+    },
+    {
+      "Name": "Lamprey",
+      "Category": "Fish",
+      "Map": "Aberration",
+      "EntityId": "Lamprey_Character_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Lamprey/Lamprey_Character.Lamprey_Character'"
+    },
+    {
+      "Name": "Leech",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Leech_Character_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Leech/Leech_Character.Leech_Character'"
+    },
+    {
+      "Name": "Leedsichthys",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Leedsichthys_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Leedsichthys/Leedsichthys_Character_BP.Leedsichthys_Character_BP'"
+    },
+    {
+      "Name": "Lightning Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_Lightning_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Lightning.Wyvern_Character_BP_Lightning'"
+    },
+    {
+      "Name": "Liopleurodon",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Liopleurodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Liopleurodon/Liopleurodon_Character_BP.Liopleurodon_Character_BP'"
+    },
+    {
+      "Name": "Lumina",
+      "Category": "Reptiles",
+      "Map": "Dragontopia",
+      "EntityId": "Lumina_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Dragontopia/Dragons/Eclipsar/Lumina/Lumina_Character_BP.Lumina_Character_BP'"
+    },
+    {
+      "Name": "Lymantria",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Moth_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Moth/Moth_Character_BP.Moth_Character_BP'"
+    },
+    {
+      "Name": "Lystrosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Lystro_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Lystrosaurus/Lystro_Character_BP.Lystro_Character_BP'"
+    },
+    {
+      "Name": "Macrophage",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Macrophage_Swarm_Character_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/Macrophage/Macrophage_Swarm_Character.Macrophage_Swarm_Character'"
+    },
+    {
+      "Name": "Maeguana",
+      "Category": "Reptiles",
+      "Map": "Astraeos",
+      "EntityId": "Maelizard_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Maelizard/Maelizard_Character_BP.Maelizard_Character_BP'"
+    },
+    {
+      "Name": "Maewing",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "MilkGlider_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/MilkGlider/MilkGlider_Character_BP.MilkGlider_Character_BP'"
+    },
+    {
+      "Name": "Magmasaur",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Cherufe_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Cherufe/Cherufe_Character_BP.Cherufe_Character_BP'"
+    },
+    {
+      "Name": "Malfunctioned Tek Giganotosaurus",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicGigant_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Giganotosaurus/BionicGigant_Character_BP_Malfunctioned.BionicGigant_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Giganotosaurus",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicGigant_Character_BP_Malfunctioned_Gauntlet_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/MissionVariants/Gauntlet/Lunar/BionicGigant_Character_BP_Malfunctioned_Gauntlet.BionicGigant_Character_BP_Malfunctioned_Gauntlet'"
+    },
+    {
+      "Name": "Malfunctioned Tek Parasaur",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicPara_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Para/BionicPara_Character_BP_Malfunctioned.BionicPara_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Quetzal",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicQuetz_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Quetzalcoatlus/BionicQuetz_Character_BP_Malfunctioned.BionicQuetz_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Raptor",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicRaptor_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/BionicRaptor_Character_BP_Malfunctioned.BionicRaptor_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Rex",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicRex_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/BionicRex_Character_BP_Malfunctioned.BionicRex_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Stegosaurus",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicStego_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stego/BionicStego_Character_BP_Malfunctioned.BionicStego_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malfunctioned Tek Triceratops",
+      "Category": "Malfunctioned Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicTrike_Character_BP_Malfunctioned_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trike/BionicTrike_Character_BP_Malfunctioned.BionicTrike_Character_BP_Malfunctioned'"
+    },
+    {
+      "Name": "Malleocephalus",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Malleocephalus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Malleocephalus/Malleocephalus_Character_BP.Malleocephalus_Character_BP'"
+    },
+    {
+      "Name": "Malwyn",
+      "Category": "Mammals",
+      "Map": "Lost Colony",
+      "EntityId": "DevilFox_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/DevilFox/DevilFox_Character_BP.DevilFox_Character_BP'"
+    },
+    {
+      "Name": "Mammoth",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Mammoth_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Mammoth/Mammoth_Character_BP.Mammoth_Character_BP'"
+    },
+    {
+      "Name": "Managarmr",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "IceJumper_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/IceJumper/IceJumper_Character_BP.IceJumper_Character_BP'"
+    },
+    {
+      "Name": "Manta",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Manta_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Manta/Manta_Character_BP.Manta_Character_BP'"
+    },
+    {
+      "Name": "Manticore (Alpha)",
+      "Category": "Bosses",
+      "Map": "Scorched Earth",
+      "EntityId": "Manticore_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Manticore/Manticore_Character_BP_Hard.Manticore_Character_BP_Hard'"
+    },
+    {
+      "Name": "Manticore (Beta)",
+      "Category": "Bosses",
+      "Map": "Scorched Earth",
+      "EntityId": "Manticore_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Manticore/Manticore_Character_BP_Medium.Manticore_Character_BP_Medium'"
+    },
+    {
+      "Name": "Manticore (Gamma)",
+      "Category": "Bosses",
+      "Map": "Scorched Earth",
+      "EntityId": "Manticore_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Manticore/Manticore_Character_BP_Easy.Manticore_Character_BP_Easy'"
+    },
+    {
+      "Name": "Mantis",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Mantis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Mantis/Mantis_Character_BP.Mantis_Character_BP'"
+    },
+    {
+      "Name": "Mantis Ghost",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Ghost_Mantis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Mantis/Ghost_Mantis_Character_BP.Ghost_Mantis_Character_BP'"
+    },
+    {
+      "Name": "Mantis Shrimp",
+      "Category": "Invertebrates",
+      "Map": "Aquatica",
+      "EntityId": "MantisShrimp_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/MantisShrimp/MantisShrimp_Character_BP.MantisShrimp_Character_BP'"
+    },
+    {
+      "Name": "Mega Mek",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "MegaMek_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Mek/MegaMek_Character_BP.MegaMek_Character_BP'"
+    },
+    {
+      "Name": "Megachelon",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "GiantTurtle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/GiantTurtle/GiantTurtle_Character_BP.GiantTurtle_Character_BP'"
+    },
+    {
+      "Name": "Megalania",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Megalania_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalania/Megalania_Character_BP.Megalania_Character_BP'"
+    },
+    {
+      "Name": "Megaloceros",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Stag_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stag/Stag_Character_BP.Stag_Character_BP'"
+    },
+    {
+      "Name": "Megalodon",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Megalodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalodon/Megalodon_Character_BP.Megalodon_Character_BP'"
+    },
+    {
+      "Name": "Megalosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Megalosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megalosaurus/Megalosaurus_Character_BP.Megalosaurus_Character_BP'"
+    },
+    {
+      "Name": "Meganeura",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Dragonfly_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dragonfly/Dragonfly_Character_BP.Dragonfly_Character_BP'"
+    },
+    {
+      "Name": "Megapithecus",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Gorilla_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Gorilla/Gorilla_Character_BP.Gorilla_Character_BP'"
+    },
+    {
+      "Name": "Megapithecus (Alpha)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Gorilla_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Gorilla/Gorilla_Character_BP_Hard.Gorilla_Character_BP_Hard'"
+    },
+    {
+      "Name": "Megapithecus (Beta)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Gorilla_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Gorilla/Gorilla_Character_BP_Medium.Gorilla_Character_BP_Medium'"
+    },
+    {
+      "Name": "Megapithecus (Gamma)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "Gorilla_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Gorilla/Gorilla_Character_BP_Easy.Gorilla_Character_BP_Easy'"
+    },
+    {
+      "Name": "Megaraptor",
+      "Category": "Dinosaurs",
+      "Map": "Valguero",
+      "EntityId": "ValMegaraptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Megaraptor/ValMegaraptor_Character_BP.ValMegaraptor_Character_BP'"
+    },
+    {
+      "Name": "Megatherium",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Megatherium_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Megatherium/Megatherium_Character_BP.Megatherium_Character_BP'"
+    },
+    {
+      "Name": "Mek",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Mek_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Mek/Mek_Character_BP.Mek_Character_BP'"
+    },
+    {
+      "Name": "Mesopithecus",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Monkey_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Monkey/Monkey_Character_BP.Monkey_Character_BP'"
+    },
+    {
+      "Name": "Microraptor",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Microraptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Microraptor/Microraptor_Character_BP.Microraptor_Character_BP'"
+    },
+    {
+      "Name": "Monodon",
+      "Category": "Mammals",
+      "Map": "Aquatica",
+      "EntityId": "Monodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Monodon/Monodon_Character_BP.Monodon_Character_BP'"
+    },
+    {
+      "Name": "Morellatops",
+      "Category": "Dinosaurs",
+      "Map": "Scorched Earth",
+      "EntityId": "camelsaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Camelsaurus/camelsaurus_Character_BP.camelsaurus_Character_BP'"
+    },
+    {
+      "Name": "Mosasaurus",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Mosa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Mosasaurus/Mosa_Character_BP.Mosa_Character_BP'"
+    },
+    {
+      "Name": "Moschops",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Moschops_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Moschops/Moschops_Character_BP.Moschops_Character_BP'"
+    },
+    {
+      "Name": "Mudpuppy",
+      "Category": "Amphibians",
+      "Map": "Aquatica",
+      "EntityId": "Mudpuppy_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Mudpuppy/Mudpuppy_Character_BP.Mudpuppy_Character_BP'"
+    },
+    {
+      "Name": "Nameless",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "ChupaCabra_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/ChupaCabra/ChupaCabra_Character_BP.ChupaCabra_Character_BP'"
+    },
+    {
+      "Name": "Noglin",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "BrainSlug_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BrainSlug/BrainSlug_Character_BP.BrainSlug_Character_BP'"
+    },
+    {
+      "Name": "Oasisaur",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Oasisaur_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/Frontier/Dinos/Oasisaur/Oasisaur_Character_BP.Oasisaur_Character_BP'"
+    },
+    {
+      "Name": "Ocepechelon",
+      "Category": "Reptiles",
+      "Map": "Aquatica",
+      "EntityId": "Ocepechelon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Ocepechelon/Ocepechelon_Character_BP.Ocepechelon_Character_BP'"
+    },
+    {
+      "Name": "Oil Jug Bug",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Jugbug_Oil_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Jugbug/Jugbug_Oil_Character_BP.Jugbug_Oil_Character_BP'"
+    },
+    {
+      "Name": "Onchopristis",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Onchopristis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Onchopristis/Onchopristis_Character_BP.Onchopristis_Character_BP'"
+    },
+    {
+      "Name": "Onyc",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Bat_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Bat/Bat_Character_BP.Bat_Character_BP'"
+    },
+    {
+      "Name": "Ossidon",
+      "Category": "Mammals",
+      "Map": "Lost Colony",
+      "EntityId": "SnowMonster_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/SnowMonster/SnowMonster_Character_BP.SnowMonster_Character_BP'"
+    },
+    {
+      "Name": "Otter",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Otter_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP'"
+    },
+    {
+      "Name": "Overseer",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "EndBoss_Character_C",
+      "Blueprint": "Blueprint'/Game/EndGame/Dinos/Endboss/EndBoss_Character.EndBoss_Character'"
+    },
+    {
+      "Name": "Overseer (Alpha)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "EndBoss_Character_Hard_C",
+      "Blueprint": "Blueprint'/Game/EndGame/Dinos/Endboss/EndBoss_Character_Hard.EndBoss_Character_Hard'"
+    },
+    {
+      "Name": "Overseer (Beta)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "EndBoss_Character_Medium_C",
+      "Blueprint": "Blueprint'/Game/EndGame/Dinos/Endboss/EndBoss_Character_Medium.EndBoss_Character_Medium'"
+    },
+    {
+      "Name": "Overseer (Gamma)",
+      "Category": "Bosses",
+      "Map": "General",
+      "EntityId": "EndBoss_Character_Easy_C",
+      "Blueprint": "Blueprint'/Game/EndGame/Dinos/Endboss/EndBoss_Character_Easy.EndBoss_Character_Easy'"
+    },
+    {
+      "Name": "Oviraptor",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Oviraptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Oviraptor/Oviraptor_Character_BP.Oviraptor_Character_BP'"
+    },
+    {
+      "Name": "Ovis",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Sheep_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sheep/Sheep_Character_BP.Sheep_Character_BP'"
+    },
+    {
+      "Name": "Pachy",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Pachy_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Pachy/Pachy_Character_BP.Pachy_Character_BP'"
+    },
+    {
+      "Name": "Pachyrhinosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Pachyrhino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Pachyrhinosaurus/Pachyrhino_Character_BP.Pachyrhino_Character_BP'"
+    },
+    {
+      "Name": "Palaeoctopus",
+      "Category": "Invertebrates",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Palaeoctopus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/TidesOfFortune/Dinos/Paleoctopus/Palaeoctopus_Character_BP.Palaeoctopus_Character_BP'"
+    },
+    {
+      "Name": "Paraceratherium",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Paracer_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Paraceratherium/Paracer_Character_BP.Paracer_Character_BP'"
+    },
+    {
+      "Name": "Parakeet Fish School",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "MicrobeSwarmChar_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/Swarms/MicrobeSwarmChar_BP.MicrobeSwarmChar_BP'"
+    },
+    {
+      "Name": "Parasaur",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Para_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Para/Para_Character_BP.Para_Character_BP'"
+    },
+    {
+      "Name": "Parrot",
+      "Category": "Birds",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Parrot_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/TidesOfFortune/Dinos/Parrot/Parrot_Character_BP.Parrot_Character_BP'"
+    },
+    {
+      "Name": "Pegomastax",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Pegomastax_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Pegomastax/Pegomastax_Character_BP.Pegomastax_Character_BP'"
+    },
+    {
+      "Name": "Pelagornis",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "Pela_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Pelagornis/Pela_Character_BP.Pela_Character_BP'"
+    },
+    {
+      "Name": "Phiomia",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Phiomia_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Phiomia/Phiomia_Character_BP.Phiomia_Character_BP'"
+    },
+    {
+      "Name": "Phoenix",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Phoenix_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Phoenix/Phoenix_Character_BP.Phoenix_Character_BP'"
+    },
+    {
+      "Name": "Piranha",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Piranha_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Piranha/Piranha_Character_BP.Piranha_Character_BP'"
+    },
+    {
+      "Name": "Plesiosaur",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Plesiosaur_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Plesiosaur/Plesiosaur_Character_BP.Plesiosaur_Character_BP'"
+    },
+    {
+      "Name": "Poison Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_Poison_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Poison.Wyvern_Character_BP_Poison'"
+    },
+    {
+      "Name": "Procoptodon",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Procoptodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Procoptodon/Procoptodon_Character_BP.Procoptodon_Character_BP'"
+    },
+    {
+      "Name": "Pteranodon",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Ptero_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ptero/Ptero_Character_BP.Ptero_Character_BP'"
+    },
+    {
+      "Name": "Pulmonoscorpius",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Scorpion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Scorpion/Scorpion_Character_BP.Scorpion_Character_BP'"
+    },
+    {
+      "Name": "Purlovia",
+      "Category": "Synapsids",
+      "Map": "General",
+      "EntityId": "Purlovia_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Purlovia/Purlovia_Character_BP.Purlovia_Character_BP'"
+    },
+    {
+      "Name": "Pygocentrus",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Pygocentrus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Pygocentrus/Pygocentrus_Character_BP.Pygocentrus_Character_BP'"
+    },
+    {
+      "Name": "Pygocentrus (Alpha)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Pygocentrus_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Pygocentrus/Pygocentrus_Character_BP_Hard.Pygocentrus_Character_BP_Hard'"
+    },
+    {
+      "Name": "Pygocentrus (Beta)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Pygocentrus_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Pygocentrus/Pygocentrus_Character_BP_Medium.Pygocentrus_Character_BP_Medium'"
+    },
+    {
+      "Name": "Pygocentrus (Gamma)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Pygocentrus_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Pygocentrus/Pygocentrus_Character_BP_Easy.Pygocentrus_Character_BP_Easy'"
+    },
+    {
+      "Name": "Pyromane",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "FireLion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/FireLion/FireLion_Character_BP.FireLion_Character_BP'"
+    },
+    {
+      "Name": "Qarmoutus",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Qarmoutus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Qarmoutus/Qarmoutus_Character_BP.Qarmoutus_Character_BP'"
+    },
+    {
+      "Name": "Quetzal",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Quetz_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Quetzalcoatlus/Quetz_Character_BP.Quetz_Character_BP'"
+    },
+    {
+      "Name": "R-Allosaurus",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Allo_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Allo_Character_BP_Rockwell.Allo_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Brontosaurus",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Sauropod_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Sauropod_Character_BP_Rockwell.Sauropod_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Carbonemys",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Turtle_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Turtle_Character_BP_Rockwell.Turtle_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Carnotaurus",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Carno_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Carno_Character_BP_Rockwell.Carno_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Daeodon",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Daeodon_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Daeodon_Character_BP_Eden.Daeodon_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Dilophosaur",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Dilo_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Dilo_Character_BP_Rockwell.Dilo_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Dire Bear",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Direbear_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Direbear_Character_BP_Rockwell.Direbear_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Direwolf",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Direwolf_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Direwolf_Character_BP_Eden.Direwolf_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Equus",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Equus_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Equus_Character_BP_Eden.Equus_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Gasbags",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "GasBags_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/GasBags_Character_BP_Eden.GasBags_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Giganotosaurus",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Gigant_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Gigant_Character_BP_Rockwell.Gigant_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Megatherium",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Megatherium_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Megatherium_Character_BP_Eden.Megatherium_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Parasaur",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Para_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Para_Character_BP_Eden.Para_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Procoptodon",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Procoptodon_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Procoptodon_Character_BP_Eden.Procoptodon_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Quetzal",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Quetz_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Quetz_Character_BP_Rockwell.Quetz_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "R-Reaper King",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Xenomorph_Character_BP_Male_Gen2_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Xenomorph_Character_BP_Male_Gen2.Xenomorph_Character_BP_Male_Gen2'"
+    },
+    {
+      "Name": "R-Reaper King (Tamed)",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Xenomorph_Character_BP_Male_Tamed_Gen2_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Xenomorph_Character_BP_Male_Tamed_Gen2.Xenomorph_Character_BP_Male_Tamed_Gen2'"
+    },
+    {
+      "Name": "R-Reaper Queen",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Xenomorph_Character_BP_Female_Gen2_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Xenomorph_Character_BP_Female_Gen2.Xenomorph_Character_BP_Female_Gen2'"
+    },
+    {
+      "Name": "R-Snow Owl",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Owl_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Owl_Character_BP_Eden.Owl_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Thylacoleo",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Thylacoleo_Character_BP_Eden_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Thylacoleo_Character_BP_Eden.Thylacoleo_Character_BP_Eden'"
+    },
+    {
+      "Name": "R-Velonasaur",
+      "Category": "R-Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Spindles_Character_BP_Rockwell_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/BiomeVariants/Spindles_Character_BP_Rockwell.Spindles_Character_BP_Rockwell'"
+    },
+    {
+      "Name": "Raptor",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Raptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/Raptor_Character_BP.Raptor_Character_BP'"
+    },
+    {
+      "Name": "Rare X-Sabertooth Salmon",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Rare_Lunar_Salmon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Lunar_Salmon/Rare_Lunar_Salmon_Character_BP.Rare_Lunar_Salmon_Character_BP'"
+    },
+    {
+      "Name": "Ravager",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "CaveWolf_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/CaveWolf/CaveWolf_Character_BP.CaveWolf_Character_BP'"
+    },
+    {
+      "Name": "Reaper King",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Xenomorph_Character_BP_Male_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male.Xenomorph_Character_BP_Male'"
+    },
+    {
+      "Name": "Reaper King (Tamed)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Xenomorph_Character_BP_Male_Tamed_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male_Tamed.Xenomorph_Character_BP_Male_Tamed'"
+    },
+    {
+      "Name": "Reaper Prince",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Xenomorph_Character_BP_Male_InitialBuryOnly_Adolescent_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male_InitialBuryOnly_Adolescent.Xenomorph_Character_BP_Male_InitialBuryOnly_Adolescent'"
+    },
+    {
+      "Name": "Reaper Queen",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Xenomorph_Character_BP_Female_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Female.Xenomorph_Character_BP_Female'"
+    },
+    {
+      "Name": "Rex",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Rex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/Rex_Character_BP.Rex_Character_BP'"
+    },
+    {
+      "Name": "Rex Ghost",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Ghost_Rex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/Ghost_Rex_Character_BP.Ghost_Rex_Character_BP'"
+    },
+    {
+      "Name": "Rhyniognatha",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Rhynio_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rhyniognatha/Rhynio_Character_BP.Rhynio_Character_BP'"
+    },
+    {
+      "Name": "Riftcrawler",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "RiftCrawler_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Riftcrawler/RiftCrawler_Character_BP.RiftCrawler_Character_BP'"
+    },
+    {
+      "Name": "Riftwalker",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Riftwalker_BP_C",
+      "Blueprint": "Blueprint'/Game//Abyss/Dinos/Riftwalker/Riftwalker_BP.Riftwalker_BP'"
+    },
+    {
+      "Name": "Rock Drake",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "RockDrake_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/RockDrake/RockDrake_Character_BP.RockDrake_Character_BP'"
+    },
+    {
+      "Name": "Rock Elemental",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "RockGolem_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/RockGolem/RockGolem_Character_BP.RockGolem_Character_BP'"
+    },
+    {
+      "Name": "Rockwell",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Rockwell_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/Rockwell/Rockwell_Character_BP.Rockwell_Character_BP'"
+    },
+    {
+      "Name": "Rockwell (Alpha)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Rockwell_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/Rockwell/Rockwell_Character_BP_Hard.Rockwell_Character_BP_Hard'"
+    },
+    {
+      "Name": "Rockwell (Beta)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Rockwell_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/Rockwell/Rockwell_Character_BP_Medium.Rockwell_Character_BP_Medium'"
+    },
+    {
+      "Name": "Rockwell (Gamma)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Rockwell_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/Rockwell/Rockwell_Character_BP_Easy.Rockwell_Character_BP_Easy'"
+    },
+    {
+      "Name": "Rockwell Node",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_FinalFight_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Dinos/RockwellNode_Character_BP_FinalFight.RockwellNode_Character_BP_FinalFight'"
+    },
+    {
+      "Name": "Rockwell Node (Alpha)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_FinalFight_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Alpha/RockwellNode_Character_BP_FinalFight_Alpha.RockwellNode_Character_BP_FinalFight_Alpha'"
+    },
+    {
+      "Name": "Rockwell Node (Beta)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_FinalFight_Beta_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Beta/RockwellNode_Character_BP_FinalFight_Beta.RockwellNode_Character_BP_FinalFight_Beta'"
+    },
+    {
+      "Name": "Rockwell Node (Gamma)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_FinalFight_Gamma_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Gamma/RockwellNode_Character_BP_FinalFight_Gamma.RockwellNode_Character_BP_FinalFight_Gamma'"
+    },
+    {
+      "Name": "Rockwell Prime",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_Boss_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Dinos/RockwellNode_Character_BP_Boss.RockwellNode_Character_BP_Boss'"
+    },
+    {
+      "Name": "Rockwell Prime (Alpha)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_Boss_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Alpha/RockwellNode_Character_BP_Boss_Alpha.RockwellNode_Character_BP_Boss_Alpha'"
+    },
+    {
+      "Name": "Rockwell Prime (Beta)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_Boss_Beta_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Beta/RockwellNode_Character_BP_Boss_Beta.RockwellNode_Character_BP_Boss_Beta'"
+    },
+    {
+      "Name": "Rockwell Prime (Gamma)",
+      "Category": "Bosses",
+      "Map": "Genesis: Part 2",
+      "EntityId": "RockwellNode_Character_BP_Boss_Gamma_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Missions/ModularMission/FinalBattleAlt/Difficulties/Gamma/RockwellNode_Character_BP_Boss_Gamma.RockwellNode_Character_BP_Boss_Gamma'"
+    },
+    {
+      "Name": "Rockwell Tentacle",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "RockwellTentacle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/RockwellTentacle/RockwellTentacle_Character_BP.RockwellTentacle_Character_BP'"
+    },
+    {
+      "Name": "Rockwell Tentacle (Alpha)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "RockwellTentacle_Character_BP_Alpha_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/RockwellTentacle/RockwellTentacle_Character_BP_Alpha.RockwellTentacle_Character_BP_Alpha'"
+    },
+    {
+      "Name": "Rockwell Tentacle (Beta)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "RockwellTentacle_Character_BP_Beta_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/RockwellTentacle/RockwellTentacle_Character_BP_Beta.RockwellTentacle_Character_BP_Beta'"
+    },
+    {
+      "Name": "Rockwell Tentacle (Gamma)",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "RockwellTentacle_Character_BP_Gamma_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Boss/RockwellTentacle/RockwellTentacle_Character_BP_Gamma.RockwellTentacle_Character_BP_Gamma'"
+    },
+    {
+      "Name": "Roll Rat",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "MoleRat_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/MoleRat/MoleRat_Character_BP.MoleRat_Character_BP'"
+    },
+    {
+      "Name": "Rubble Golem",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "RubbleGolem_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/RockGolem/RubbleGolem_Character_BP.RubbleGolem_Character_BP'"
+    },
+    {
+      "Name": "Sabertooth",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Saber_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Saber/Saber_Character_BP.Saber_Character_BP'"
+    },
+    {
+      "Name": "Sabertooth Salmon",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Salmon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Salmon/Salmon_Character_BP.Salmon_Character_BP'"
+    },
+    {
+      "Name": "Sarco",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Sarco_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sarco/Sarco_Character_BP.Sarco_Character_BP'"
+    },
+    {
+      "Name": "Scout",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Scout_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Scout/Scout_Character_BP.Scout_Character_BP'"
+    },
+    {
+      "Name": "Seahorse",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Seahorse_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Seahorse/Seahorse_Character_BP.Seahorse_Character_BP'"
+    },
+    {
+      "Name": "Seeker",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "Pteroteuthis_Char_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Pteroteuthis/Pteroteuthis_Char_BP.Pteroteuthis_Char_BP'"
+    },
+    {
+      "Name": "Shadowmane",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "LionfishLion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/LionfishLion/LionfishLion_Character_BP.LionfishLion_Character_BP'"
+    },
+    {
+      "Name": "Shastasaurus",
+      "Category": "Reptiles",
+      "Map": "The Center",
+      "EntityId": "Shastasaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Shastasaurus/Shastasaurus_Character_BP.Shastasaurus_Character_BP'"
+    },
+    {
+      "Name": "Shinehorn",
+      "Category": "Fantasy Creatures",
+      "Map": "Aberration",
+      "EntityId": "LanternGoat_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/LanternGoat/LanternGoat_Character_BP.LanternGoat_Character_BP'"
+    },
+    {
+      "Name": "Sinomacrops",
+      "Category": "Reptiles",
+      "Map": "Lost Island",
+      "EntityId": "Sinomacrops_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostIsland/Dinos/Sinomacrops/Sinomacrops_Character_BP.Sinomacrops_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Bronto",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_Sauropod_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Sauropod/Bone_Sauropod_Character_BP.Bone_Sauropod_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Carnotaurus",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_MegaCarno_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Carno/Bone_MegaCarno_Character_BP.Bone_MegaCarno_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Giganotosaurus",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_Gigant_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Giganotosaurus/Bone_Gigant_Character_BP.Bone_Gigant_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Jerboa",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Bone_Jerboa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Jerboa/Bone_Jerboa_Character_BP.Bone_Jerboa_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Quetzal",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_Quetz_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Quetzalcoatlus/Bone_Quetz_Character_BP.Bone_Quetz_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Raptor",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_MegaRaptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/Bone_MegaRaptor_Character_BP.Bone_MegaRaptor_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Rex",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_MegaRex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/Bone_MegaRex_Character_BP.Bone_MegaRex_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Stego",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_Stego_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stego/Bone_Stego_Character_BP.Bone_Stego_Character_BP'"
+    },
+    {
+      "Name": "Skeletal Trike",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Bone_Trike_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trike/Bone_Trike_Character_BP.Bone_Trike_Character_BP'"
+    },
+    {
+      "Name": "Snow Owl",
+      "Category": "Birds",
+      "Map": "Extinction",
+      "EntityId": "Owl_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Owl/Owl_Character_BP.Owl_Character_BP'"
+    },
+    {
+      "Name": "Snow Owl Ghost",
+      "Category": "Event Creatures",
+      "Map": "Extinction",
+      "EntityId": "Ghost_Owl_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Owl/Ghost_Owl_Character_BP.Ghost_Owl_Character_BP'"
+    },
+    {
+      "Name": "Solwyn",
+      "Category": "Mammals",
+      "Map": "Lost Colony",
+      "EntityId": "AngelFox_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/AngelFox/AngelFox_Character_BP.AngelFox_Character_BP'"
+    },
+    {
+      "Name": "Spino",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Spino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Spino/Spino_Character_BP.Spino_Character_BP'"
+    },
+    {
+      "Name": "Spring Drakeling",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "ShoulderDragon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Spring.ShoulderDragon_Character_BP_Spring'"
+    },
+    {
+      "Name": "Stegosaurus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Stego_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stego/Stego_Character_BP.Stego_Character_BP'"
+    },
+    {
+      "Name": "Stereolepis",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Stereolepis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Stereolepis/Stereolepis_Character_BP.Stereolepis_Character_BP'"
+    },
+    {
+      "Name": "Summer Drakeling",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "ShoulderDragon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Summer.ShoulderDragon_Character_BP_Summer'"
+    },
+    {
+      "Name": "Summoner",
+      "Category": "Fantasy Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "Summoner_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/Summoner/Summoner_Character_BP.Summoner_Character_BP'"
+    },
+    {
+      "Name": "Super Turkey",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "Turkey_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dodo/Turkey_Character_BP.Turkey_Character_BP'"
+    },
+    {
+      "Name": "Surface Reaper King Ghost",
+      "Category": "Event Creatures",
+      "Map": "Aberration",
+      "EntityId": "Ghost_Xenomorph_Character_BP_Male_Surface_C",
+      "Blueprint": "Blueprint'/Game/Aberration/Dinos/Nameless/Ghost_Xenomorph_Character_BP_Male_Surface.Ghost_Xenomorph_Character_BP_Male_Surface'"
+    },
+    {
+      "Name": "Takifugu",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Takifugu_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Takifugu/Takifugu_Character_BP.Takifugu_Character_BP'"
+    },
+    {
+      "Name": "Tapejara",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "Tapejara_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP'"
+    },
+    {
+      "Name": "Tek Giganotosaurus",
+      "Category": "Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicGigant_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Giganotosaurus/BionicGigant_Character_BP.BionicGigant_Character_BP'"
+    },
+    {
+      "Name": "Tek Parasaur",
+      "Category": "Tek Creatures",
+      "Map": "General",
+      "EntityId": "BionicPara_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Para/BionicPara_Character_BP.BionicPara_Character_BP'"
+    },
+    {
+      "Name": "Tek Quetzal",
+      "Category": "Tek Creatures",
+      "Map": "General",
+      "EntityId": "BionicQuetz_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Quetzalcoatlus/BionicQuetz_Character_BP.BionicQuetz_Character_BP'"
+    },
+    {
+      "Name": "Tek Raptor",
+      "Category": "Tek Creatures",
+      "Map": "General",
+      "EntityId": "BionicRaptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Raptor/BionicRaptor_Character_BP.BionicRaptor_Character_BP'"
+    },
+    {
+      "Name": "Tek Rex",
+      "Category": "Tek Creatures",
+      "Map": "General",
+      "EntityId": "BionicRex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Rex/BionicRex_Character_BP.BionicRex_Character_BP'"
+    },
+    {
+      "Name": "Tek Stegosaurus",
+      "Category": "Tek Creatures",
+      "Map": "General",
+      "EntityId": "BionicStego_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Stego/BionicStego_Character_BP.BionicStego_Character_BP'"
+    },
+    {
+      "Name": "Tek Stryder",
+      "Category": "Mechanical Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "TekStrider_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/TekStrider/TekStrider_Character_BP.TekStrider_Character_BP'"
+    },
+    {
+      "Name": "Tek Triceratops",
+      "Category": "Tek Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "BionicTrike_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trike/BionicTrike_Character_BP.BionicTrike_Character_BP'"
+    },
+    {
+      "Name": "Terror Bird",
+      "Category": "Birds",
+      "Map": "General",
+      "EntityId": "TerrorBird_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/TerrorBird/TerrorBird_Character_BP.TerrorBird_Character_BP'"
+    },
+    {
+      "Name": "Therizinosaur",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Therizino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Therizinosaurus/Therizino_Character_BP.Therizino_Character_BP'"
+    },
+    {
+      "Name": "Thorny Dragon",
+      "Category": "Reptiles",
+      "Map": "Scorched Earth",
+      "EntityId": "SpineyLizard_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/SpineyLizard/SpineyLizard_Character_BP.SpineyLizard_Character_BP'"
+    },
+    {
+      "Name": "Thunnus",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Thunnus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Thunnus/Thunnus_Character_BP.Thunnus_Character_BP'"
+    },
+    {
+      "Name": "Thylacoleo",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Thylacoleo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP'"
+    },
+    {
+      "Name": "Tidepup",
+      "Category": "Amphibians",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Axolotl_Small_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Packs/TidesOfFortune/Dinos/Axolotl/Axolotl_Small/Axolotl_Small_Character_BP.Axolotl_Small_Character_BP'"
+    },
+    {
+      "Name": "Tiktaalik",
+      "Category": "Fish",
+      "Map": "Aquatica",
+      "EntityId": "Tiktaalik_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Tiktaalik/Tiktaalik_Character_BP.Tiktaalik_Character_BP'"
+    },
+    {
+      "Name": "Titanoboa",
+      "Category": "Reptiles",
+      "Map": "General",
+      "EntityId": "BoaFrill_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/BoaFrill/BoaFrill_Character_BP.BoaFrill_Character_BP'"
+    },
+    {
+      "Name": "Titanomyrma",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Ant_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ant/Ant_Character_BP.Ant_Character_BP'"
+    },
+    {
+      "Name": "Titanomyrma",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "FlyingAnt_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Ant/FlyingAnt_Character_BP.FlyingAnt_Character_BP'"
+    },
+    {
+      "Name": "Titanosaur",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Titanosaur_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/titanosaur/Titanosaur_Character_BP.Titanosaur_Character_BP'"
+    },
+    {
+      "Name": "Triceratops",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Trike_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trike/Trike_Character_BP.Trike_Character_BP'"
+    },
+    {
+      "Name": "Tridacna",
+      "Category": "Invertebrates",
+      "Map": "Aquatica",
+      "EntityId": "Tridacna_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Tridacna/Tridacna_Character_BP.Tridacna_Character_BP'"
+    },
+    {
+      "Name": "Trilobite",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Trilobite_Character_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Trilobite/Trilobite_Character.Trilobite_Character'"
+    },
+    {
+      "Name": "Troodon",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Troodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Troodon/Troodon_Character_BP.Troodon_Character_BP'"
+    },
+    {
+      "Name": "Tropeognathus",
+      "Category": "Reptiles",
+      "Map": "Crystal Isles",
+      "EntityId": "Tropeognathus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Tropeognathus/Tropeognathus_Character_BP.Tropeognathus_Character_BP'"
+    },
+    {
+      "Name": "Tropical Crystal Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Crystal Isles",
+      "EntityId": "CrystalWyvern_Character_BP_WS_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/CrystalWyvern/CrystalWyvern_Character_BP_WS.CrystalWyvern_Character_BP_WS'"
+    },
+    {
+      "Name": "Turkey",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "TurkeyBase_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dodo/TurkeyBase_Character_BP.TurkeyBase_Character_BP'"
+    },
+    {
+      "Name": "Tusoteuthis",
+      "Category": "Invertebrates",
+      "Map": "General",
+      "EntityId": "Tusoteuthis_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Tusoteuthis/Tusoteuthis_Character_BP.Tusoteuthis_Character_BP'"
+    },
+    {
+      "Name": "Umbra",
+      "Category": "Reptiles",
+      "Map": "Dragontopia",
+      "EntityId": "Umbra_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Dragontopia/Dragons/Eclipsar/Umbra/Umbra_Character_BP.Umbra_Character_BP'"
+    },
+    {
+      "Name": "Unicorn",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Equus_Character_BP_Unicorn_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Unicorn.Equus_Character_BP_Unicorn'"
+    },
+    {
+      "Name": "Veilwyn",
+      "Category": "Mammals",
+      "Map": "Lost Colony",
+      "EntityId": "YoungIceFox_DinoCompanion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/LostColony/Dinos/YoungIceFox/YoungIceFox_DinoCompanion_Character_BP.YoungIceFox_DinoCompanion_Character_BP'"
+    },
+    {
+      "Name": "Velonasaur",
+      "Category": "Fantasy Creatures",
+      "Map": "Extinction",
+      "EntityId": "Spindles_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Extinction/Dinos/Spindles/Spindles_Character_BP.Spindles_Character_BP'"
+    },
+    {
+      "Name": "Voidwyrm",
+      "Category": "Mechanical Creatures",
+      "Map": "Genesis: Part 2",
+      "EntityId": "TekWyvern_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis2/Dinos/TekWyvern/TekWyvern_Character_BP.TekWyvern_Character_BP'"
+    },
+    {
+      "Name": "Vulcanite",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Vulcanite_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Vulcanite/Vulcanite_Character_BP.Vulcanite_Character_BP'"
+    },
+    {
+      "Name": "Vulcanithys",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Vulcanithys_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Vulcanithys/Vulcanithys_Character_BP.Vulcanithys_Character_BP'"
+    },
+    {
+      "Name": "Vulcanithys (Alpha)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Vulcanithys_Character_BP_Hard_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Vulcanithys/Vulcanithys_Character_BP_Hard.Vulcanithys_Character_BP_Hard'"
+    },
+    {
+      "Name": "Vulcanithys (Beta)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Vulcanithys_Character_BP_Medium_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Vulcanithys/Vulcanithys_Character_BP_Medium.Vulcanithys_Character_BP_Medium'"
+    },
+    {
+      "Name": "Vulcanithys (Gamma)",
+      "Category": "Bosses",
+      "Map": "Aquatica",
+      "EntityId": "Vulcanithys_Character_BP_Easy_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/Vulcanithys/Vulcanithys_Character_BP_Easy.Vulcanithys_Character_BP_Easy'"
+    },
+    {
+      "Name": "Vulture",
+      "Category": "Birds",
+      "Map": "Scorched Earth",
+      "EntityId": "Vulture_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Vulture/Vulture_Character_BP.Vulture_Character_BP'"
+    },
+    {
+      "Name": "Water Jug Bug",
+      "Category": "Invertebrates",
+      "Map": "Scorched Earth",
+      "EntityId": "Jugbug_Water_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Jugbug/Jugbug_Water_Character_BP.Jugbug_Water_Character_BP'"
+    },
+    {
+      "Name": "Water Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Aquatica",
+      "EntityId": "Wyvern_Character_BP_Water_C",
+      "Blueprint": "Blueprint'/Game/Abyss/Dinos/WaterWyvern/Wyvern_Character_BP_Water.Wyvern_Character_BP_Water'"
+    },
+    {
+      "Name": "Winter Drakeling",
+      "Category": "Fantasy Creatures",
+      "Map": "Fjordur",
+      "EntityId": "ShoulderDragon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Winter.ShoulderDragon_Character_BP_Winter'"
+    },
+    {
+      "Name": "Woolly Rhino",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Rhino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/WoollyRhino/Rhino_Character_BP.Rhino_Character_BP'"
+    },
+    {
+      "Name": "Wyvern",
+      "Category": "Fantasy Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_Base_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_Base.Wyvern_Character_BP_Base'"
+    },
+    {
+      "Name": "X-Acrocanthosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Acro_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Bog_Acro/Bog_Acrocanthosaurus_Character_BP.Bog_Acrocanthosaurus_Character_BP'"
+    },
+    {
+      "Name": "X-Allosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Allo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Volcano_Allosaurus/Volcano_Allo_Character_BP.Volcano_Allo_Character_BP'"
+    },
+    {
+      "Name": "X-Ankylosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Ankylo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Volcano_Ankylosaurus/Volcano_Ankylo_Character_BP.Volcano_Ankylo_Character_BP'"
+    },
+    {
+      "Name": "X-Archelon",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Archelon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Archelon/Ocean_Archelon_Character_BP.Ocean_Archelon_Character_BP'"
+    },
+    {
+      "Name": "X-Argentavis",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Argent_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_Argentavis/Snow_Argent_Character_BP.Snow_Argent_Character_BP'"
+    },
+    {
+      "Name": "X-Basilosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Basilosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Basilosaurus/Ocean_Basilosaurus_Character_BP.Ocean_Basilosaurus_Character_BP'"
+    },
+    {
+      "Name": "X-Concavenator",
+      "Category": "Dinosaurs",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Concavenator_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Volcano_Conca/Volcano_Concavenator_Character_BP.Volcano_Concavenator_Character_BP'"
+    },
+    {
+      "Name": "X-Cryolophosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Cryolophosaurus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_Cryolophosaurus/Snow_Cryolophosaurus_Character_BP.Snow_Cryolophosaurus_Character_BP'"
+    },
+    {
+      "Name": "X-Deinosuchus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Deinosuchus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Bog_Deinosuchus/Bog_Deinosuchus_Character_BP.Bog_Deinosuchus_Character_BP'"
+    },
+    {
+      "Name": "X-Dunkleosteus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Dunkle_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Dunkleosteus/Ocean_Dunkle_Character_BP.Ocean_Dunkle_Character_BP'"
+    },
+    {
+      "Name": "X-Helicoprion",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Helicoprion_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Helicoprion/Ocean_Helicoprion_Character_BP.Ocean_Helicoprion_Character_BP'"
+    },
+    {
+      "Name": "X-Ichthyosaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Dolphin_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Dolphin/Ocean_Dolphin_Character_BP.Ocean_Dolphin_Character_BP'"
+    },
+    {
+      "Name": "X-Megalodon",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Megalodon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Megalodon/Ocean_Megalodon_Character_BP.Ocean_Megalodon_Character_BP'"
+    },
+    {
+      "Name": "X-Mosasaurus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Mosa_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Mosasaurus/Ocean_Mosa_Character_BP.Ocean_Mosa_Character_BP'"
+    },
+    {
+      "Name": "X-Otter",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Otter_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP'"
+    },
+    {
+      "Name": "X-Paraceratherium",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Paracer_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/BogParaceratherium/Bog_Paracer_Character_BP.Bog_Paracer_Character_BP'"
+    },
+    {
+      "Name": "X-Parasaur",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Para_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/BogPara/Bog_Para_Character_BP.Bog_Para_Character_BP'"
+    },
+    {
+      "Name": "X-Raptor",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Raptor_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Bog_Raptor/Bog_Raptor_Character_BP.Bog_Raptor_Character_BP'"
+    },
+    {
+      "Name": "X-Rex",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Rex_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Volcano_Rex/Volcano_Rex_Character_BP.Volcano_Rex_Character_BP'"
+    },
+    {
+      "Name": "X-Rock Elemental",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Golem_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Lava_Golem/Volcano_Golem_Character_BP.Volcano_Golem_Character_BP'"
+    },
+    {
+      "Name": "X-Sabertooth",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Saber_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_Saber/Snow_Saber_Character_BP.Snow_Saber_Character_BP'"
+    },
+    {
+      "Name": "X-Sabertooth Salmon",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Lunar_Salmon_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Lunar_Salmon/Lunar_Salmon_Character_BP.Lunar_Salmon_Character_BP'"
+    },
+    {
+      "Name": "X-Spino",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Spino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Bog_Spino/Bog_Spino_Character_BP.Bog_Spino_Character_BP'"
+    },
+    {
+      "Name": "X-Tapejara",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Bog_Tapejara_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Bog_Tapejara/Bog_Tapejara_Character_BP.Bog_Tapejara_Character_BP'"
+    },
+    {
+      "Name": "X-Triceratops",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Volcano_Trike_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Volcano_Trike/Volcano_Trike_Character_BP.Volcano_Trike_Character_BP'"
+    },
+    {
+      "Name": "X-Woolly Rhino",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Rhino_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_WoollyRhino/Snow_Rhino_Character_BP.Snow_Rhino_Character_BP'"
+    },
+    {
+      "Name": "X-Xiphactinus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Ocean_Xiphactinus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Ocean_Xiphactinus/Ocean_Xiphactinus_Character_BP.Ocean_Xiphactinus_Character_BP'"
+    },
+    {
+      "Name": "X-Yutyrannus",
+      "Category": "X-Creatures",
+      "Map": "Genesis: Part 1",
+      "EntityId": "Snow_Yutyrannus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/Genesis/Dinos/BiomeVariants/Snow_Yutyrannus/Snow_Yutyrannus_Character_BP.Snow_Yutyrannus_Character_BP'"
+    },
+    {
+      "Name": "Xiphactinus",
+      "Category": "Fish",
+      "Map": "General",
+      "EntityId": "Xiphactinus_Character_BP_ASA_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/Xiphactinus/Dinos/Xiphactinus_Character_BP_ASA.Xiphactinus_Character_BP_ASA'"
+    },
+    {
+      "Name": "Yeti",
+      "Category": "Mammals",
+      "Map": "General",
+      "EntityId": "Yeti_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Bigfoot/Yeti_Character_BP.Yeti_Character_BP'"
+    },
+    {
+      "Name": "Yi Ling",
+      "Category": "Dinosaurs",
+      "Map": "Aberration",
+      "EntityId": "YiLing_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/ASA/Dinos/YiLing/YiLing_Character_BP.YiLing_Character_BP'"
+    },
+    {
+      "Name": "Yutyrannus",
+      "Category": "Dinosaurs",
+      "Map": "General",
+      "EntityId": "Yutyrannus_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Yutyrannus/Yutyrannus_Character_BP.Yutyrannus_Character_BP'"
+    },
+    {
+      "Name": "Zombie Fire Wyvern",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_ZombieFire_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_ZombieFire.Wyvern_Character_BP_ZombieFire'"
+    },
+    {
+      "Name": "Zombie Lightning Wyvern",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_ZombieLightning_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_ZombieLightning.Wyvern_Character_BP_ZombieLightning'"
+    },
+    {
+      "Name": "Zombie Poison Wyvern",
+      "Category": "Event Creatures",
+      "Map": "Scorched Earth",
+      "EntityId": "Wyvern_Character_BP_ZombiePoison_C",
+      "Blueprint": "Blueprint'/Game/ScorchedEarth/Dinos/Wyvern/Wyvern_Character_BP_ZombiePoison.Wyvern_Character_BP_ZombiePoison'"
+    },
+    {
+      "Name": "Zomdodo",
+      "Category": "Event Creatures",
+      "Map": "General",
+      "EntityId": "ZombieDodo_Character_BP_C",
+      "Blueprint": "Blueprint'/Game/PrimalEarth/Dinos/Dodo/ZombieDodo_Character_BP.ZombieDodo_Character_BP'"
+    }
+  ]
+}
